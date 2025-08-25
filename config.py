@@ -1,7 +1,9 @@
 import os
 from typing import List
 from a2a.types import AgentCapabilities, AgentSkill, AgentCard
+from dotenv import load_dotenv
 
+load_dotenv()
 # Server Configuration
 SERVER_HOST = os.getenv("RESEARCH_AGENT_HOST", "0.0.0.0")
 SERVER_PORT = int(os.getenv("RESEARCH_AGENT_PORT", "8888"))
